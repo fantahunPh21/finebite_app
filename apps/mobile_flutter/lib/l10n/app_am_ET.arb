@@ -1,0 +1,95 @@
+{
+  "@@locale": "am_ET",
+  "appTitle": "ፋይንባይት",
+  "homeTitle": "ተጎብኝ",
+  "availableTables": "የቀሩ ጠረጴዛዎች",
+  "book": "ቦታ ይያዙ",
+  "tabExplore": "ተጎብኝ",
+  "tabBookings": "ቦታዎቼ",
+  "tabSettings": "ማስተካከያ",
+  "bookingsEmptyPlaceholder": "ጊዜ የተያዘ ቦታ የለም",
+  "language": "ቋንቋ",
+  "preferences": "ምርጫዎች",
+  "preferencesSubtitle": "ምግብ አይነት፣ ምግብ እጅግ የሚጠበቅ፣ ክንውን",
+  "city": "ከተማ",
+  "selectCity": "ከተማ ይምረጡ",
+  "addisAbaba": "አዲስ አበባ",
+  "discount": "{percent}% ቅናሽ",
+  "@discount": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "availableSlots": "የሚገኙ ጊዜዎች",
+  "viewDetails": "ዝርዝሮች ይመልከቱ",
+  "timeSlot": "{start} - {end}",
+  "@timeSlot": {
+    "placeholders": {
+      "start": {},
+      "end": {}
+    }
+  },
+  "remaining": "{count} የቀረ",
+  "@remaining": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "description": "መግለጫ",
+  "reviews": "ግምገማዎች",
+  "selectTimeSlot": "ጊዜ ይምረጡ",
+  "guestCount": "የእንግዶች ብዛት",
+  "confirmBooking": "ቦታ ያረጋግጡ",
+  "bookingFee": "የቦታ ክፍያ",
+  "back": "ተመለስ",
+  "available": "ይገኛል",
+  "allDay": "ሁሉም ሰዓት",
+  "all": "ሁሉም",
+  "guests": "{min}-{max} እንግዶች",
+  "@guests": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "yourAccount": "የእርስዎ መለያ",
+  "news": "ዜና",
+  "history": "ታሪክ",
+  "editYourDetails": "ዝርዝሮችዎን ያርትዑ",
+  "enterCode": "ኮድ ያስገቡ",
+  "inviteFriends": "ጓደኞችን ይጋብዙ",
+  "helpAndContact": "እርዳታ እና አገናኝ",
+  "howItWorks": "እንዴት ይሰራል?",
+  "contactUs": "እኛን ያግኙን",
+  "accountActions": "የመለያ ተግባራት",
+  "signOut": "ውጣ",
+  "deleteAccount": "መለያ ሰርዝ",
+  "restaurants": "ምግብ ቤቶች",
+  "viewMap": "ካርታ ይመልከቱ",
+  "about": "ስለ",
+  "viewMenu": "ምናሌ ይመልከቱ",
+  "instagram": "ኢንስታግራም",
+  "facebook": "ፌስቡክ",
+  "searchInCurrentCity": "በአሁኑ ከተማ ውስጥ ይፈልጉ",
+  "allTypes": "ሁሉም አይነቶች",
+  "vegetarian": "አትክልት ብቻ",
+  "cuisineOfEuropeanRegions": "የአውሮፓ ምግብ",
+  "breakfasts": "ቁርስ",
+  "cafe": "ካፌ",
+  "lunch": "ምሳ",
+  "designerCocktails": "የዲዛይነር ኮክቴል",
+  "italian": "የጣሊያን",
+  "cuisineOfAsianRegions": "የእስያ ምግብ",
+  "streetFood": "ፈጣን ምግብ",
+  "polish": "የፖላንድ",
+  "premium": "ፕሪሚየም",
+  "cancel": "ተወው"
+}

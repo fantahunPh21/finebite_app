@@ -1,0 +1,95 @@
+{
+  "@@locale": "en",
+  "appTitle": "Finebite",
+  "homeTitle": "Explore",
+  "availableTables": "Available tables",
+  "book": "Book",
+  "tabExplore": "Explore",
+  "tabBookings": "Bookings",
+  "tabSettings": "Settings",
+  "bookingsEmptyPlaceholder": "No bookings yet",
+  "language": "Language",
+  "preferences": "Preferences",
+  "preferencesSubtitle": "Cuisine, dietary, radius",
+  "city": "City",
+  "selectCity": "Select city",
+  "addisAbaba": "Addis Ababa",
+  "discount": "{percent}% OFF",
+  "@discount": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "availableSlots": "Available slots",
+  "viewDetails": "View details",
+  "timeSlot": "{start} - {end}",
+  "@timeSlot": {
+    "placeholders": {
+      "start": {},
+      "end": {}
+    }
+  },
+  "remaining": "{count} left",
+  "@remaining": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "description": "Description",
+  "reviews": "Reviews",
+  "selectTimeSlot": "Select time slot",
+  "guestCount": "Number of guests",
+  "confirmBooking": "Confirm booking",
+  "bookingFee": "Booking fee",
+  "back": "Back",
+  "available": "Available",
+  "allDay": "All day",
+  "all": "All",
+  "guests": "{min}-{max} guests",
+  "@guests": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "yourAccount": "Your account",
+  "news": "News",
+  "history": "History",
+  "editYourDetails": "Edit your details",
+  "enterCode": "Enter code",
+  "inviteFriends": "Invite friends",
+  "helpAndContact": "Help and Contact",
+  "howItWorks": "How it works?",
+  "contactUs": "Contact us",
+  "accountActions": "Account Actions",
+  "signOut": "Sign out",
+  "deleteAccount": "Delete account",
+  "restaurants": "Restaurants",
+  "viewMap": "View Map",
+  "about": "About",
+  "viewMenu": "View menu",
+  "instagram": "Instagram",
+  "facebook": "Facebook",
+  "searchInCurrentCity": "Search in current city",
+  "allTypes": "All types",
+  "vegetarian": "Vegetarian",
+  "cuisineOfEuropeanRegions": "Cuisine of European regions",
+  "breakfasts": "Breakfasts",
+  "cafe": "Café",
+  "lunch": "Lunch",
+  "designerCocktails": "Designer cocktails",
+  "italian": "Italian",
+  "cuisineOfAsianRegions": "Cuisine of Asian regions",
+  "streetFood": "Street food",
+  "polish": "Polish",
+  "premium": "Premium",
+  "cancel": "Cancel"
+}
